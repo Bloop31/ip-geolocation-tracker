@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ip tracker(manual+automatic)</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+        <h1>🌍 IP Geolocation Tracker</h1>
+
+            <div class="search-box">
+                <input type="text" id="ipInput" placeholder="Enter IP address">
+                <button id="searchBtn">Search</button>
+            </div>
+            <p id="loader"></p>
+            <p id="error"></p>
+            <div class="result-card" id="resultCard">
+                <div class="row"><span>IP</span><span id="ip"></span></div>
+                <div class="row"><span>City</span><span id="city"></span></div>
+                <div class="row"><span>Region</span><span id="region"></span></div>
+                <div class="row"><span>Country</span><span id="country"></span></div>
+                <div class="row"><span>ISP</span><span id="org"></span></div>
+                <div class="row"><span>Timezone</span><span id="timezone"></span></div>
+                <div class="row"><span>Latitude</span><span id="latitude"></span></div>
+                <div class="row"><span>Longitude</span><span id="longitude"></span></div>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
