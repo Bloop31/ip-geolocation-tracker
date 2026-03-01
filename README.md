@@ -1,4 +1,4 @@
-#IP Geolocation Tracker
+##IP Geolocation Tracker
 
 A JavaScript-based web application that detects a user's public IP address automatically and allows manual IP lookup. The app fetches real-time geolocation data using a public REST API and displays structured location details in a modern UI.
 
